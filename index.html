@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar CEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Consulta de CEP</h2>
+
+    <label for="cep"> CEP (somente números):</label>
+    <input type="text" name="cep" id="cep" placeholder="Digite o CEP" maxlength="8">
+
+    <button id="buscar">Buscar</button>
+    <button id="limpar" type="button">Limpar</button>
+
+    <div id="mensagem"></div>
+
+    <div id="resultado" class="result" style="display:none;">
+    <p><strong>CEP:</strong> <span id="res-cep"></span></p>
+    <p><strong>Logradouro:</strong> <span id="res-logradouro"></span></p>
+    <p><strong>Bairro:</strong> <span id="res-bairro"></span></p>
+    <p><strong>Cidade / UF:</strong> <span id="res-cidade"></span></p>
+    <p><strong>Complemento:</strong> <span id="res-complemento"></span></p>
+    </div>
+    <script src="script.js" defer></script> 
+</body>
+</html>
